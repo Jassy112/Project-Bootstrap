@@ -1,0 +1,282 @@
+:root{
+    --section-color:#f5fbff;
+    --main-color:#009DFF;
+    --light-color:#5DB2FF;
+    --black-color:#1F1F1F;
+    --text-color:#212529;
+    --gray-color:#C7C7C7;
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
+/*3alashan maykonsh fyh space wala scroll fy el screens w kolhom yeb2o wa5den nafs el width w fit screen*/
+.docmed{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+ #header{
+    background-color: var(--section-color);
+    font-size: small;
+    padding:  0 5px;
+}
+.header-links{
+    color: var(--gray-color);
+    font-size: small;
+}
+.header-links:hover{
+    color: var(--light-color);
+}
+#header .links{
+    margin-top: 20px;
+    font-size: small;
+}
+#header .links{
+    color: var(--light-color);
+}
+#header span{
+    color: var(--gray-color);
+} 
+.links span {
+  margin-right: 30px;
+}
+.main-btn{
+    color: white;
+    background-color: var(--main-color);
+    text-decoration: none;
+    font-size: small;
+}
+.main-btn:hover{
+    color: var(--light-color);
+    border: 1px solid #5DB2FF ;
+}
+.navbar{
+   background-color: white; 
+   font-size: small;
+}
+   .logo{
+    font-size: small;
+    max-height: 40px;
+    width: auto; 
+}
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .nav-link:hover{
+    color: var(--black-color);
+}
+.dropdown-item{
+    font-size: small;
+}
+.dropdown:hover > .dropdown-menu{
+    display: block;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  border-radius: 10px;
+  border: 1px solid white ;
+  width: 45px;
+  height: 45px;
+}
+.carousel-control-prev:hover,
+.carousel-control-next:hover{
+    background-color: var(--main-color);
+}
+h3{
+    color: var(--text-color);
+}
+h3 span{
+    font-weight: 700;
+    font-size: 35px;
+   letter-spacing: 3px;
+}
+.boxed-btn3{
+     color: white;
+    background-color: var(--main-color);
+    text-decoration: none;
+    font-size: small;
+    border: none;
+}
+.boxed-btn3:hover{
+    background-color: white;
+    color: var(--light-color);
+    border: 1px solid #5DB2FF ;
+}
+.carousel-caption p{
+    color: #727272;
+    font-weight: 400;
+}
+.mobile{
+    object-fit: cover;
+    height: 50vh;
+}
+/* Start Features*/
+#feature{
+ background-color: #87c5ff; 
+  font-size: 15px;
+}
+.feat-color1{
+    background-color: var(--light-color);
+}
+.feat-color,
+.feat-color1{
+    color: white;
+}
+.btn-feat{
+     color: white;
+    border: 1px solid white;
+    text-decoration: none;
+    font-size: small;
+    margin-bottom: 20px;
+}
+.btn-feat:hover{
+    color: var(--light-color);
+    background-color: white;
+}
+#landing{
+    margin-bottom: 100px;
+    text-align: left;
+}
+/*End Features*/
+/*Start Welcome*/
+ .wl-img{
+    width: 90%;
+    margin-right: 10px;
+}
+.wlc-info h2{
+    font-size: 18px;
+    position: relative;
+}
+.wlc-info h2::after{
+    content: "";
+    width: 60px;
+    height: 2px;
+    background-color: var(--light-color);
+    position: absolute;
+    bottom: -10px;
+    right: 83%;
+    transform: translateX(-50%);
+}
+.wlc-info ul{
+list-style-type: none;
+}
+.wlc-info svg{
+    color: var(--light-color);
+}
+.learn-btn{
+   color: var(--light-color);
+    background-color: white;
+    border: 1px solid #5DB2FF;
+    border-radius: 5px;
+    padding: 8px 15px;
+}
+.wlc-info > .learn-btn:hover{
+    color: white;
+    background-color: var(--light-color);
+    border: none;
+}
+/*End Welcome*/
+.background{
+    background-color: var(--section-color);
+}
+/*Start Department*/
+.main-title h2{
+    position: relative;
+}
+.main-title h2::after{
+    content: "";
+    width: 60px;
+    height: 2px;
+    background-color: var(--light-color);
+    position: absolute;
+    bottom: -10px;
+    right: 45%;
+    transform: translateX(-50%);
+}
+.depart-info{
+    text-align: left;
+}
+.depart-row{
+    row-gap: 20px;
+}
+.depart-btn{
+    color: var(--light-color);
+}
+.depart-info h4:hover{
+color: var(--light-color);
+cursor: pointer;
+}
+/*End Department*/
+/*Start Landing2*/
+.landing2-text > p{
+    color: white;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+.landing2-text > p::after{
+     content: "";
+    width: 60px;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    bottom: 60px;
+    right: 45%;
+    transform: translateX(-50%);
+}
+.landing2-text span{
+    font-size: 13px;
+}
+#landing2{
+    margin-bottom: 100px;
+}
+/*End Landing2*/
+/*Start Business*/
+.business-tabs{
+    font-size: 20px;
+   /*  margin-left: 200px; */
+}
+.business-tabs button{
+    color: var(--text-color);
+}
+.business-icon{
+  width: 65px;
+  height: 60px;
+  background-color: var(--light-color);
+  border-radius: 50%;
+  color: white;
+}
+.business-text{
+ margin-top: 50px;
+/*  margin-left: 200px; */
+}
+.business-text p{
+    font-size: 15px;
+}
+.business-img{
+  /*   margin-left: 60px; */
+}
+/*End Business*/
+.owl-carousel .card:hover .card-body {
+  background-color: var(--light-color) !important;
+  color: #fff !important;
+}
+.owl-cards{
+   padding-left: 85px;
+   padding-right: 70px;
+}
+
+.footer{
+    background-color: var(--text-color);
+}
+.footer-logo{
+    color: white;
+}
+.footer .facebook{
+    background-color: #1877f2;
+}
+ .footer .twitter{
+    background-color: #1da1fa;
+ }
+ .footer .instagram{
+    background-color: #E1306C;
+ }
